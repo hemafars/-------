@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+</style>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    let body = document.querySelector("body");
+    body.style.margin = "0"
+
+    let continer = document.createElement("div");
+    continer.style.width = "100%";
+    continer.style.height = "100vh";
+    continer.style.position = "relative"
+    body.appendChild(continer);
+
+    let red = document.createElement("div");
+    red.style.position = "absolute";
+    red.style.top = "0"
+    red.style.width = "100%";
+    red.style.backgroundColor = "red";
+    red.style.height = "33.3333%";
+    continer.appendChild(red);
+
+    let white = document.createElement("div");
+    white.style.position = "absolute";
+    white.style.display = "flex"
+    white.style.justifyContent = "center";
+    white.style.top = "33.3333%"
+    white.style.width = "100%";
+    white.style.backgroundColor = "white";
+    white.style.height = "33.3333%";
+    continer.appendChild(white);
+
+    let black = document.createElement("div");
+    black.style.position = "absolute";
+    black.style.bottom = "0"
+    black.style.width = "100%";
+    black.style.backgroundColor = "black";
+    black.style.height = "33.3333%";
+    continer.appendChild(black);
+
+    let eagle = document.createElement("img");
+    eagle.setAttribute('src', "eagle.svg");
+    white.appendChild(eagle);
+  </script>
+</body>
+
+</html>
